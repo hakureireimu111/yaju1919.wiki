@@ -24,4 +24,4 @@ https://glitch.com/edit/#!/periwinkle-brawny-soccer
 
 おみくじとあわせて使ってね
 
-以上
+また更新するのでよろしく～。
