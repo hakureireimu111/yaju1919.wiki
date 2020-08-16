@@ -3,9 +3,8 @@
 
 招待していない場合は
 
-https://discord.com/api/oauth2/authorize?
+https://discord.com/api/oauth2/authorize
 client_id=744126414021722192&permissions=8&scope=bot
-
 にアクセスして、入れてね。
 
 オフラインになったら
